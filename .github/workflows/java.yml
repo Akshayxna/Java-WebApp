@@ -23,7 +23,7 @@ jobs:
           SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
         run: >
           mvn -B verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar
-          -Dsonar.projectKey=java-webapp
+          -Dsonar.projectKey=javaWebapp
           -Dsonar.qualitygate.wait=true
 
       - name: Upload WAR file
